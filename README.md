@@ -70,6 +70,3 @@ Python 3.13.5에서 코드 셀 35개를 순서대로 실행해 결과 파일 28�
 
 데이터 출처는 Yeh, I. (2009), [Default of Credit Card Clients](https://doi.org/10.24432/C55S3H), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)입니다. 분석 시 변수명을 정리하고 범주형 변수를 전처리했습니다. 원자료는 포함하지 않습니다.
 
-## AI 활용
-
-코드 작성과 오류 수정, 분석 결과 검토 및 발표 문구 다듬기에 생성형 AI를 활용했습니다.
